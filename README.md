@@ -1,7 +1,7 @@
 # dsh-go-pocket
 
-> **中：** 将 dsh-pocket 手机访问搬入 dsh-go 原生界面，提供二维码、地址、密码、隧道开关遥控面板。
-> **英：** Brings dsh-pocket mobile access into dsh-go native interface; QR code, address, password, and tunnel switch remote panel.
+> 将 dsh-pocket 手机访问搬入 dsh-go 原生界面，提供二维码、地址、密码、隧道开关遥控面板。
+> Brings dsh-pocket mobile access into dsh-go native interface; QR code, address, password, and tunnel switch remote panel.
 
 ---
 
